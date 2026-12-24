@@ -5,7 +5,6 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { AlertCircle, CheckCircle2, Loader2, Send } from 'lucide-react';
 import { SectionHeading } from '@/components/common/SectionHeading';
-import { SITE_CONFIG } from '@/config/site';
 import { ENQUIRY_TYPES, type EnquiryType } from '@/types';
 import { EnquiryServiceError, submitContactEnquiry } from '@/services/enquiryService';
 
@@ -117,20 +116,6 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ selectedEnquiryT
         />
 
         <div className="mt-10 bg-[#FFFFFF] border border-[#EDE2D2] rounded-2xl p-6 sm:p-10 shadow-[0_18px_48px_-28px_rgba(56,40,32,0.16)]">
-          {!SITE_CONFIG.supabase.isConfigured && (
-            <div
-              role="status"
-              className="mb-6 p-4 rounded-xl bg-[#FFF1DC] border border-[#E7C98B] flex items-start gap-3 text-xs sm:text-sm text-[#382820]"
-            >
-              <AlertCircle className="w-5 h-5 text-[#8B2332] shrink-0 mt-0.5" />
-              <p>
-                <strong>Database Configuration Required:</strong> Connect your Supabase credentials
-                in <code>.env</code> to enable live enquiry submissions. No simulated success
-                messages are shown without database confirmation.
-              </p>
-            </div>
-          )}
-
           {confirmedId && (
             <div
               role="status"
