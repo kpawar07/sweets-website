@@ -1,0 +1,457 @@
+{
+  "brand": "Murlidhar Sweets",
+  "referenceWebsite": "https://www.murlidharsweets.in/",
+  "generatedAt": "2026-12-24T10:51:36.999Z",
+  "totalAssets": 56,
+  "note": "All images downloaded locally from the official Murlidhar Sweets reference site. Replace any low-resolution asset with studio photography prior to launch.",
+  "assets": [
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/store-logo/8770883/iXunljGN.webp",
+      "localPath": "/images/brand/murlidhar-logo.webp",
+      "association": "Brand Logo",
+      "type": "brand",
+      "bytes": 28150,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/favicon/8770883/8wzXsPE6.png",
+      "localPath": "/images/brand/murlidhar-favicon.png",
+      "association": "Favicon",
+      "type": "brand",
+      "bytes": 2668,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/4L5TeuCN.webp",
+      "localPath": "/images/banners/hero-desktop-1.webp",
+      "association": "Hero Banner Desktop 1",
+      "type": "banner",
+      "bytes": 650442,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/T4PDodKn.webp",
+      "localPath": "/images/banners/hero-desktop-2.webp",
+      "association": "Hero Banner Desktop 2",
+      "type": "banner",
+      "bytes": 570624,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/NXpa7tSb.webp",
+      "localPath": "/images/banners/hero-desktop-3.webp",
+      "association": "Hero Banner Desktop 3",
+      "type": "banner",
+      "bytes": 941232,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/tA1AwYWq.webp",
+      "localPath": "/images/banners/hero-desktop-4.webp",
+      "association": "Hero Banner Desktop 4",
+      "type": "banner",
+      "bytes": 527628,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/5UDir6Zl.webp",
+      "localPath": "/images/banners/hero-mobile-1.webp",
+      "association": "Hero Banner Mobile 1",
+      "type": "banner",
+      "bytes": 337076,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/rQFwLmeV.webp",
+      "localPath": "/images/banners/hero-mobile-2.webp",
+      "association": "Hero Banner Mobile 2",
+      "type": "banner",
+      "bytes": 352176,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/j8ZJKoE9.webp",
+      "localPath": "/images/banners/hero-mobile-3.webp",
+      "association": "Hero Banner Mobile 3",
+      "type": "banner",
+      "bytes": 789978,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/themes/8770883/59jv1UDu.webp",
+      "localPath": "/images/banners/hero-mobile-4.webp",
+      "association": "Hero Banner Mobile 4",
+      "type": "banner",
+      "bytes": 534742,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/Vhamjq79.webp",
+      "localPath": "/images/categories/pedas.webp",
+      "association": "Pedas",
+      "type": "category",
+      "bytes": 22574,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/DRMQmWc0.webp",
+      "localPath": "/images/categories/milk-barfi.webp",
+      "association": "Milk Barfi",
+      "type": "category",
+      "bytes": 32344,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/JGHn1sys.webp",
+      "localPath": "/images/gifting/diwali-gifting-boxs.webp",
+      "association": "Diwali Gifting Boxs",
+      "type": "gifting",
+      "bytes": 325684,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/gsZ6z7xO.webp",
+      "localPath": "/images/categories/kaju-katri.webp",
+      "association": "Kaju Katri",
+      "type": "category",
+      "bytes": 40824,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/bLxmgxZp.webp",
+      "localPath": "/images/categories/dryfruit-sweets.webp",
+      "association": "Dryfruit Sweets",
+      "type": "category",
+      "bytes": 71508,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/kUyoSdbB.webp",
+      "localPath": "/images/categories/natural-sweets.webp",
+      "association": "Natural Sweets",
+      "type": "category",
+      "bytes": 41176,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/3AMmuZNU.webp",
+      "localPath": "/images/categories/arabian-dessert.webp",
+      "association": "Arabian Dessert",
+      "type": "category",
+      "bytes": 281592,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/xRx3MBzu.webp",
+      "localPath": "/images/categories/milk-fancy-sweet.webp",
+      "association": "Milk Fancy Sweet",
+      "type": "category",
+      "bytes": 20080,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/9PlnnWEX.webp",
+      "localPath": "/images/categories/mix-kaju-katri-and-kaju-roll.webp",
+      "association": "Mix kaju katri & kaju roll",
+      "type": "category",
+      "bytes": 18870,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/vY0ZjOnK.webp",
+      "localPath": "/images/categories/halwa.webp",
+      "association": "Halwa",
+      "type": "category",
+      "bytes": 31066,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/A80O4vlY.webp",
+      "localPath": "/images/categories/laddu.webp",
+      "association": "Laddu",
+      "type": "category",
+      "bytes": 33730,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/cL7TocTe.webp",
+      "localPath": "/images/categories/mix-milk-sweets.webp",
+      "association": "Mix Milk Sweets",
+      "type": "category",
+      "bytes": 470720,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/PMUKkrZ7.webp",
+      "localPath": "/images/categories/mix-no-sugar-sweets.webp",
+      "association": "Mix No Sugar Sweets",
+      "type": "category",
+      "bytes": 32726,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/LmANMsES.webp",
+      "localPath": "/images/categories/bengali-sweets.webp",
+      "association": "Bengali Sweets",
+      "type": "category",
+      "bytes": 17612,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/r81oI7Ou.webp",
+      "localPath": "/images/categories/basundi.webp",
+      "association": "Basundi",
+      "type": "category",
+      "bytes": 19936,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/pTGcQUSW.webp",
+      "localPath": "/images/categories/khakhra.webp",
+      "association": "Khakhra",
+      "type": "category",
+      "bytes": 271292,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/NouVYUs8.webp",
+      "localPath": "/images/categories/namkeen.webp",
+      "association": "Namkeen",
+      "type": "category",
+      "bytes": 333232,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/kmolSxEO.webp",
+      "localPath": "/images/gifting/gift-hamper.webp",
+      "association": "Gift Hamper",
+      "type": "gifting",
+      "bytes": 860624,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/0ScO8Yb2.webp",
+      "localPath": "/images/categories/saffron.webp",
+      "association": "Saffron",
+      "type": "category",
+      "bytes": 219378,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/r1niquf3.webp",
+      "localPath": "/images/categories/sharbat.webp",
+      "association": "Sharbat",
+      "type": "category",
+      "bytes": 41402,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/7KpaNBcq.webp",
+      "localPath": "/images/categories/winter-special.webp",
+      "association": "Winter Special",
+      "type": "category",
+      "bytes": 253396,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/Vml3ldiS.webp",
+      "localPath": "/images/categories/besan-sweets.webp",
+      "association": "Besan Sweets",
+      "type": "category",
+      "bytes": 30512,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/kRJxjF58.webp",
+      "localPath": "/images/categories/bhakhri.webp",
+      "association": "Bhakhri",
+      "type": "category",
+      "bytes": 283444,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/cWp4wNSU.webp",
+      "localPath": "/images/categories/dryfruits.webp",
+      "association": "Dryfruits",
+      "type": "category",
+      "bytes": 144374,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/PbIQxmzw.webp",
+      "localPath": "/images/categories/fancy-chocolate.webp",
+      "association": "Fancy Chocolate",
+      "type": "category",
+      "bytes": 162878,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/Le5nf0e4.webp",
+      "localPath": "/images/categories/ghee.webp",
+      "association": "Ghee",
+      "type": "category",
+      "bytes": 139022,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_category/8770883/yA5opVhf.webp",
+      "localPath": "/images/categories/freeze-dried-items.webp",
+      "association": "Freeze Dried Items",
+      "type": "category",
+      "bytes": 74950,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/ypsAHa4K.webp",
+      "localPath": "/images/products/col-dryfruit-sweet.webp",
+      "association": "Dryfruit Sweet",
+      "type": "collection",
+      "bytes": 35290,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/NhS2UTzK.webp",
+      "localPath": "/images/products/col-milk-sweets.webp",
+      "association": "Milk Sweets",
+      "type": "collection",
+      "bytes": 32824,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/4Zim8L8e.webp",
+      "localPath": "/images/products/col-kaju-katri.webp",
+      "association": "Kaju Katri",
+      "type": "collection",
+      "bytes": 26410,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/Qc5zFfjM.webp",
+      "localPath": "/images/products/col-mumbai-halwa.webp",
+      "association": "Mumbai Halwa",
+      "type": "collection",
+      "bytes": 30192,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/T7dNfqQ1.webp",
+      "localPath": "/images/products/col-modak.webp",
+      "association": "Modak",
+      "type": "collection",
+      "bytes": 17924,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/Ssf2CvL6.webp",
+      "localPath": "/images/products/col-besan-ghee-sweets.webp",
+      "association": "Besan ghee sweets",
+      "type": "collection",
+      "bytes": 378260,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/0GmWoFVM.webp",
+      "localPath": "/images/products/col-shrikhand.webp",
+      "association": "Shrikhand",
+      "type": "collection",
+      "bytes": 19104,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/xQnzgNe7.webp",
+      "localPath": "/images/products/col-bengali-sweets.webp",
+      "association": "Bengali Sweets",
+      "type": "collection",
+      "bytes": 20366,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/Mu2R5WQF.webp",
+      "localPath": "/images/products/col-basundi.webp",
+      "association": "Basundi",
+      "type": "collection",
+      "bytes": 20318,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/i8gSNCJx.webp",
+      "localPath": "/images/products/col-khakhra.webp",
+      "association": "Khakhra",
+      "type": "collection",
+      "bytes": 442090,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/RqKpbdAw.webp",
+      "localPath": "/images/gifting/col-diwali-gifting-boxs.webp",
+      "association": "Diwali Gifting Boxs",
+      "type": "gifting",
+      "bytes": 308048,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/KvOCVBRy.webp",
+      "localPath": "/images/products/col-mix-katri-and-roll.webp",
+      "association": "Mix Katri & Roll",
+      "type": "collection",
+      "bytes": 10752,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/gSwJjqfZ.webp",
+      "localPath": "/images/products/col-besan-sweets.webp",
+      "association": "Besan Sweets",
+      "type": "collection",
+      "bytes": 23886,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/5q1ILWtQ.webp",
+      "localPath": "/images/products/col-dry-fruits.webp",
+      "association": "Dry Fruits",
+      "type": "collection",
+      "bytes": 240994,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/lbaxFCrp.webp",
+      "localPath": "/images/products/col-fancy-chocolate.webp",
+      "association": "Fancy Chocolate",
+      "type": "collection",
+      "bytes": 71678,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/PXgIXrwr.webp",
+      "localPath": "/images/products/col-namkeens.webp",
+      "association": "Namkeens",
+      "type": "collection",
+      "bytes": 315276,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/vTxTyQOl.webp",
+      "localPath": "/images/products/col-sharbat.webp",
+      "association": "Sharbat",
+      "type": "collection",
+      "bytes": 165112,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/9xeoW2qg.webp",
+      "localPath": "/images/products/col-freeze-dried-items.webp",
+      "association": "Freeze dried items",
+      "type": "collection",
+      "bytes": 75066,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    },
+    {
+      "sourceUrl": "https://cdn.dotpe.in/longtail/item_collection/8770883/zbahGkDC.webp",
+      "localPath": "/images/products/col-ganpati-special.webp",
+      "association": "Ganpati Special",
+      "type": "collection",
+      "bytes": 153256,
+      "reuseStatus": "Referenced from official murlidharsweets.in storefront — confirm commercial reuse permission with business owner."
+    }
+  ]
+}

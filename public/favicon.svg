@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mahalaxmi Sweets">
+  <rect width="64" height="64" rx="16" fill="#FFFCF6" stroke="#C49A45" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#E7C98B" stroke-width="1" stroke-dasharray="2.5 2.5" />
+  <!-- Stylized royal lotus emblem -->
+  <path d="M32 14C36.5 21 39 27 32 36C25 27 27.5 21 32 14Z" fill="#8B2332" />
+  <path d="M18 27C24 25.5 28.5 29 30.5 36.5C23 36 19.2 32.5 18 27Z" fill="#C49A45" />
+  <path d="M46 27C40 25.5 35.5 29 33.5 36.5C41 36 44.8 32.5 46 27Z" fill="#C49A45" />
+  <circle cx="32" cy="24.5" r="2.2" fill="#E7C98B" />
+  <path d="M20 44.5C26 48.2 38 48.2 44 44.5" fill="none" stroke="#C49A45" stroke-width="2" stroke-linecap="round" />
+  <circle cx="32" cy="49.5" r="1.5" fill="#8B2332" />
+</svg>

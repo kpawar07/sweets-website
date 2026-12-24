@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  /* Murlidhar Sweets — Luxury Light Editorial Design System */
+  --color-ivory: #FFFCF6;
+  --color-cream: #FFF1DC;
+  --color-pure-white: #FFFFFF;
+  --color-champagne: #C49A45;
+  --color-soft-gold: #E7C98B;
+  --color-accent-maroon: #8B2332;
+  --color-maroon-deep: #6E1B27;
+  --color-text-deep: #382820;
+  --color-text-muted: #78675B;
+  --color-border-soft: #EDE2D2;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    background-color: var(--color-ivory);
+    color: var(--color-text-deep);
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+    color: var(--color-text-deep);
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-champagne);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle, breathable Indian heritage background textures */
+.bg-silk-ivory {
+  background-color: #FFFCF6;
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(231, 201, 139, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 88% 80%, rgba(255, 241, 220, 0.65) 0%, transparent 50%);
+}
+
+.bg-editorial-jaali {
+  background-color: #FFFCF6;
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 6 L37 27 L58 32 L37 37 L32 58 L27 37 L6 32 L27 27 Z' fill='none' stroke='%23C49A45' stroke-opacity='0.12' stroke-width='0.9'/%3E%3Ccircle cx='32' cy='32' r='2.5' fill='none' stroke='%238B2332' stroke-opacity='0.08' stroke-width='0.8'/%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+.bg-warm-cream {
+  background-color: #FFF1DC;
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(196, 154, 69, 0.08) 1px, transparent 1.5px),
+    radial-gradient(circle at 75% 75%, rgba(139, 35, 50, 0.035) 1.5px, transparent 2px);
+  background-size: 40px 40px;
+}
+
+/* Arch & editorial framing */
+.arch-frame {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+}
+
+.gold-hairline {
+  background: linear-gradient(90deg, transparent, #C49A45, transparent);
+  height: 1px;
+}
+
+/* Animated nav underline */
+.nav-underline {
+  position: relative;
+}
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1.5px;
+  background-color: #C49A45;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+.nav-underline:hover::after,
+.nav-underline[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+/* Layout container */
+.site-container {
+  width: 100%;
+  max-width: 1380px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 3.2vw, 2.5rem);
+  padding-right: clamp(1rem, 3.2vw, 2.5rem);
+}
+
+/* Hide scrollbars cleanly for horizontal filter chips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
